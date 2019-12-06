@@ -39,6 +39,21 @@
 * getHousingLocationByTrainingLocation(int trainingLocationID);
 * getAllHousingLocations();
 
+### TrainingLocation Service
+* createTrainingLocation(TrainingLocation trainingLocation)
+* deleteTrainingLocation(TrainingLocation trainingLocation)
+* getTrainingLocation(int trainingLocationID)
+* updateTrainingLocation(TrainingLocation trainingLocation)
+* getAllTrainingLocations()
+
+# Controllers
+
+### HousingLocation Controller
+* createHousingLocation(@RequestBody(required = false) HousingLocation housingLocation)
+* getHousingLocation(@PathVariable("housingID") int housingID)
+* getAllHousingLocations()
+* getHousingLocationsByTrainingLocation(@PathVariable("trainingLocationID") int trainingLocationID)
+
 
 
 
