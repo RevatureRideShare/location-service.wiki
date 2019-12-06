@@ -46,13 +46,19 @@
 * updateTrainingLocation(TrainingLocation trainingLocation)
 * getAllTrainingLocations()
 
-# Controllers
+## Controllers
 
 ### HousingLocation Controller
 * createHousingLocation(@RequestBody(required = false) HousingLocation housingLocation)
 * getHousingLocation(@PathVariable("housingID") int housingID)
 * getAllHousingLocations()
 * getHousingLocationsByTrainingLocation(@PathVariable("trainingLocationID") int trainingLocationID)
+
+### TrainingLocation Controller
+* getHousingLocationsByTrainingLocation(@PathVariable("trainingLocationID") int trainingLocationID)
+* getAllTrainingLocations()
+
+
 
 
 
